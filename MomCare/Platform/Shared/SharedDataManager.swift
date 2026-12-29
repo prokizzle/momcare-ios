@@ -3,7 +3,7 @@ import os
 import WidgetKit
 
 struct SharedDataManager: Sendable {
-    static let suiteName = "group.com.feelingmindful.momcare"
+    static let suiteName = "group.ch.prokes.momcare"
     private static let logger = Logger(subsystem: "com.momcare", category: "SharedDataManager")
 
     #if DEBUG

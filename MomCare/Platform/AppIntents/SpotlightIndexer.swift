@@ -12,8 +12,8 @@ import UniformTypeIdentifiers
 final class SpotlightIndexer {
     static let shared = SpotlightIndexer()
 
-    private let babyDomain = "com.feelingmindful.momcare.babies"
-    private let feedingDomain = "com.feelingmindful.momcare.feedings"
+    private let babyDomain = "ch.prokes.momcare.babies"
+    private let feedingDomain = "ch.prokes.momcare.feedings"
 
     private static let logger = Logger(subsystem: "com.momcare", category: "SpotlightIndexer")
 

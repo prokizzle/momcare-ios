@@ -4,7 +4,7 @@ import StoreKit
 
 private extension Logger {
     static let store = Logger(
-        subsystem: Bundle.main.bundleIdentifier ?? "com.feelingmindful.momcare",
+        subsystem: Bundle.main.bundleIdentifier ?? "ch.prokes.momcare",
         category: "StoreManager"
     )
 }
@@ -12,10 +12,10 @@ private extension Logger {
 // MARK: - Product Identifiers
 
 enum StoreProduct: String, CaseIterable, Sendable {
-    case premiumMonthly = "com.feelingmindful.momcare.premium.monthly"
-    case premiumAnnual = "com.feelingmindful.momcare.premium.annual"
-    case premiumPlusMonthly = "com.feelingmindful.momcare.premiumplus.monthly"
-    case premiumPlusAnnual = "com.feelingmindful.momcare.premiumplus.annual"
+    case premiumMonthly = "ch.prokes.momcare.premium.monthly"
+    case premiumAnnual = "ch.prokes.momcare.premium.annual"
+    case premiumPlusMonthly = "ch.prokes.momcare.premiumplus.monthly"
+    case premiumPlusAnnual = "ch.prokes.momcare.premiumplus.annual"
 
     var tier: SubscriptionTier {
         switch self {
