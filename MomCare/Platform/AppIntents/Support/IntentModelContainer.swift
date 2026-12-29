@@ -12,7 +12,7 @@ enum IntentModelContainer {
         let schema = Schema(versionedSchema: SchemaV6.self)
         let config = ModelConfiguration(
             schema: schema,
-            groupContainer: .identifier("group.com.feelingmindful.momcare"),
+            groupContainer: .identifier("group.ch.prokes.momcare"),
             cloudKitDatabase: .none
         )
         return try ModelContainer(

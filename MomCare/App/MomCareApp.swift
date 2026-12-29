@@ -14,7 +14,7 @@ struct MomCareApp: App {
         let modelConfiguration = ModelConfiguration(
             schema: schema,
             isStoredInMemoryOnly: false,
-            groupContainer: .identifier("group.com.feelingmindful.momcare")
+            groupContainer: .identifier("group.ch.prokes.momcare")
         )
 
         do {

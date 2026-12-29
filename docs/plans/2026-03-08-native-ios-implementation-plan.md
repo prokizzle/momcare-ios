@@ -8,9 +8,9 @@
 
 **Tech Stack:** SwiftUI (iOS 17+), SwiftData, Firebase iOS SDK 11+, Swift Testing, Swift 6 strict concurrency, XcodeGen
 
-**Repo:** `feeling-mindful/momcare-ios` — regenerate Xcode project with `xcodegen generate`
+**Repo:** `prokizzle/momcare-ios` — regenerate Xcode project with `xcodegen generate`
 
-**Flutter Reference:** `feeling-mindful/baby-mother-care` (archived, behavioral spec only)
+**Flutter Reference:** `baby-mother-care` (archived, behavioral spec only)
 
 ---
 
@@ -846,7 +846,7 @@ Use PhotosUI `PhotosPicker` for image selection. Timeline view with `LazyVStack`
 **Files:**
 - Create: `MomCare/Platform/Shared/SharedDataManager.swift`
 
-Use App Group (`group.com.feelingmindful.momcare`) with `UserDefaults(suiteName:)` for lightweight widget data. Write last feeding time, self-care summary on each update.
+Use App Group (`group.ch.prokes.momcare`) with `UserDefaults(suiteName:)` for lightweight widget data. Write last feeding time, self-care summary on each update.
 
 ### 10.2: Live Activity
 

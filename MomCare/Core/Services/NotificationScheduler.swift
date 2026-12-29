@@ -4,7 +4,7 @@ import UserNotifications
 
 private extension Logger {
     static let notifications = Logger(
-        subsystem: Bundle.main.bundleIdentifier ?? "com.feelingmindful.momcare",
+        subsystem: Bundle.main.bundleIdentifier ?? "ch.prokes.momcare",
         category: "Notifications"
     )
 }

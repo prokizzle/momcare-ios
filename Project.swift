@@ -10,7 +10,7 @@ let baseSettings: SettingsDictionary = [
 
 let project = Project(
     name: "MomCare",
-    organizationName: "feelingmindful",
+    organizationName: "prokes",
     settings: .settings(
         base: baseSettings,
         configurations: [
@@ -23,7 +23,7 @@ let project = Project(
             name: "MomCare",
             destinations: .iOS,
             product: .app,
-            bundleId: "com.feelingmindful.momcare",
+            bundleId: "ch.prokes.momcare",
             deploymentTargets: .iOS("26.0"),
             infoPlist: .file(path: "MomCare/App/Info.plist"),
             sources: ["MomCare/**/*.swift", "MomCare/**/*.metal"],
@@ -66,7 +66,7 @@ let project = Project(
             name: "MomCareTests",
             destinations: .iOS,
             product: .unitTests,
-            bundleId: "com.feelingmindful.momcare.tests",
+            bundleId: "ch.prokes.momcare.tests",
             deploymentTargets: .iOS("26.0"),
             infoPlist: .default,
             sources: ["MomCareTests/**/*.swift"],
@@ -78,7 +78,7 @@ let project = Project(
             name: "MomCareUITests",
             destinations: .iOS,
             product: .uiTests,
-            bundleId: "com.feelingmindful.momcare.uitests",
+            bundleId: "ch.prokes.momcare.uitests",
             deploymentTargets: .iOS("26.0"),
             infoPlist: .default,
             sources: ["MomCareUITests/**/*.swift"],
@@ -90,7 +90,7 @@ let project = Project(
             name: "MomCareWidgetExtension",
             destinations: .iOS,
             product: .appExtension,
-            bundleId: "com.feelingmindful.momcare.widgets",
+            bundleId: "ch.prokes.momcare.widgets",
             deploymentTargets: .iOS("26.0"),
             infoPlist: .file(path: "MomCareWidgetExtension/Info.plist"),
             sources: [

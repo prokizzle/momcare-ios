@@ -85,5 +85,5 @@ Only the base protocol in MOM-1. Feature-specific protocols come in MOM-2+.
 ## Firebase Project
 
 - Project ID: `momcare-ios`
-- Bundle ID: `com.feelingmindful.momcare`
+- Bundle ID: `ch.prokes.momcare`
 - Services: Firestore (nam5), Auth (Anonymous + Google Sign-In)

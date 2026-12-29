@@ -6,7 +6,7 @@ Build a smart "Next Action" widget and a generic Live Activity for any in-progre
 
 ## SharedDataManager
 
-Lightweight key-value snapshot in `UserDefaults(suiteName: "group.com.feelingmindful.momcare")`. The main app writes on every state change; the widget reads instantly.
+Lightweight key-value snapshot in `UserDefaults(suiteName: "group.ch.prokes.momcare")`. The main app writes on every state change; the widget reads instantly.
 
 ### Keys
 

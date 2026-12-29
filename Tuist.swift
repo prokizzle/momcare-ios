@@ -1,3 +1,3 @@
 import ProjectDescription
 
-let tuist = Tuist(fullHandle: "FeelingMindfulOrg/momcare")
+let tuist = Tuist()

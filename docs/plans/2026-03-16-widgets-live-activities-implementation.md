@@ -20,7 +20,7 @@
 
 **What to build:**
 
-A `@MainActor` struct that reads/writes to `UserDefaults(suiteName: "group.com.feelingmindful.momcare")`. All keys use a `"mc_"` prefix to avoid collisions with SwiftData's use of the same container.
+A `@MainActor` struct that reads/writes to `UserDefaults(suiteName: "group.ch.prokes.momcare")`. All keys use a `"mc_"` prefix to avoid collisions with SwiftData's use of the same container.
 
 ```swift
 import Foundation
@@ -28,7 +28,7 @@ import WidgetKit
 
 @MainActor
 struct SharedDataManager {
-    static let suiteName = "group.com.feelingmindful.momcare"
+    static let suiteName = "group.ch.prokes.momcare"
 
     private static var defaults: UserDefaults {
         UserDefaults(suiteName: suiteName) ?? .standard
@@ -336,7 +336,7 @@ struct EndActivityAppIntent: AppIntent {
         let config = ModelConfiguration(
             schema: schema,
             isStoredInMemoryOnly: false,
-            groupContainer: .identifier("group.com.feelingmindful.momcare")
+            groupContainer: .identifier("group.ch.prokes.momcare")
         )
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = ModelContext(container)
